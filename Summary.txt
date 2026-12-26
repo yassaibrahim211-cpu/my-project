@@ -1,0 +1,41 @@
+RAID Level        : RAID 1
+Rotational Lat.   : 2.000 ms
+Transfer Time     : 0.625 ms
+Service Time      : 7.625 ms
+IOPS / Disk       : 131.15
+Write Penalty     : 2
+Disk Load         : 1560.00 IOPS
+Raw Capacity      : 800.00 GB
+Usable Capacity   : 400.00 GB
+Disks (Cap/Perf)  : 2 / 12
+IoT Missing Cells : 45
+Reliability %     : 92.5% -> 99.4%
+
+
+Summary Statistics:
+{
+  "TotalTime_s": {
+    "mean": 0.171,
+    "std": 0.025,
+    "min": 0.139,
+    "max": 0.209
+  },
+  "IOPS_effective": {
+    "mean": 390.822,
+    "std": 48.284,
+    "min": 328.35,
+    "max": 464.0
+  },
+  "Throughput_MBps": {
+    "mean": 24.425,
+    "std": 3.018,
+    "min": 20.52,
+    "max": 29.0
+  },
+  "ReliabilityAfter_pct": {
+    "mean": 99.27,
+    "std": 0.431,
+    "min": 98.88,
+    "max": 99.92
+  }
+}

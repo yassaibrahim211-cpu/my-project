@@ -1,0 +1,13 @@
+{
+  "num_disks": 4,
+  "disk_size_gb": 200.0,
+  "rpm": 15000.0,
+  "seek_ms": 5.0,
+  "transfer_MBps": 100.0,
+  "total_iops": 1200.0,
+  "read_pct": 70.0,
+  "write_pct": 30.0,
+  "block_kb": 64,
+  "blocks": 40,
+  "raid_level": "RAID 1"
+}
